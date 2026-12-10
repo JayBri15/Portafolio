@@ -1,4 +1,4 @@
-# Portafolio de Hardly J. Jesus Brito
+# Portafolio de Hardly J Jesus Brito
 
 Portafolio personal adaptable para presentar trabajo multimedia, motion graphics,
 diseño y herramientas creativas. Está construido con HTML semántico, CSS y módulos
