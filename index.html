@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b1220" />
+    <!-- Metadatos de búsqueda y vistas previas al compartir el portafolio. -->
     <meta
       name="description"
       content="Portafolio de Hardly J. Jesus Brito: edición audiovisual, motion graphics, diseño gráfico y creatividad digital."
@@ -15,28 +16,20 @@
       content="Creatividad y tecnología para dar vida a ideas visuales."
     />
     <title>Hardly J Jesus Brito — Portafolio creativo</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Prepara la carga de las tipografías usadas por el diseño. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
-    <script type="module" src="./src/main.js"></script>
+    <!-- Vite compila TypeScript y monta React desde este punto de entrada. -->
+    <script type="module" src="/src/main.tsx"></script>
   </head>
   <body>
+    <!-- React inserta la aplicación dentro de este nodo raíz. -->
     <a class="skip-link" href="#main">Saltar al contenido</a>
-    <div id="site-header"></div>
-    <main id="main">
-      <div id="hero"></div>
-      <div id="about"></div>
-      <div id="skills"></div>
-      <div id="ai"></div>
-      <div id="projects"></div>
-      <div id="tools"></div>
-      <div id="experience"></div>
-      <div id="contact"></div>
-    </main>
-    <div id="site-footer"></div>
+    <div id="root"></div>
   </body>
 </html>

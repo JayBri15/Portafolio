@@ -1,20 +1,23 @@
+// Datos personales compartidos por el encabezado, el hero y los enlaces de contacto.
 export const profile = {
-  name: "Hardly J Jesus Brito",
+  name: "Hardly J. Jesus Brito",
   initials: "HJ",
   role: "Multimedia Creative | Video Editor | Motion Graphics Designer",
   email: "jaybri1008@gmail.com",
   instagram: "https://www.instagram.com/hal_li.boi?fqnt=eDhlNHF3eWp3OWVj",
   instagramHandle: "@hal_li.boi",
-};
+} as const;
 
+// Define las etiquetas y anclas que conectan el menú con las secciones de la página.
 export const navigation = [
   { label: "Inicio", href: "#inicio" },
   { label: "Sobre mí", href: "#sobre-mi" },
   { label: "Proyectos", href: "#proyectos" },
   { label: "Habilidades", href: "#habilidades" },
   { label: "Contacto", href: "#contacto" },
-];
+] as const;
 
+// Agrupa habilidades por especialidad; cada icono debe existir en el catálogo de Icon.
 export const skillGroups = [
   {
     number: "01",
@@ -61,10 +64,18 @@ export const skillGroups = [
       "Paletas de color",
     ],
   },
-];
+] as const;
 
-export const aiTools = ["ChatGPT", "Google Gemini", "Kling AI", "ElevenLabs", "Higgsfield AI"];
+// Herramientas generativas que se muestran en la sección de IA.
+export const aiTools = [
+  "ChatGPT",
+  "Google Gemini",
+  "Kling AI",
+  "ElevenLabs",
+  "Higgsfield AI",
+] as const;
 
+// Contenido de la galería; category se usa para filtrar y visual elige el arte de portada.
 export const projects = [
   {
     id: "motion-graphics",
@@ -86,20 +97,22 @@ export const projects = [
       "Edición de video para YouTube y redes sociales: gameplays, contenido vertical y colaboraciones con clientes individuales.",
     visual: "editing",
   },
-];
+] as const;
 
+// Opciones del filtro. Los valores deben coincidir con una categoría o ser "all".
 export const projectFilters = [
   { label: "Todos", value: "all" },
   { label: "Video editing", value: "Video Editing" },
   { label: "Motion graphics", value: "Motion Graphics" },
   { label: "Diseño gráfico", value: "Graphic Design" },
   { label: "Contenido IA", value: "AI Content" },
-];
+] as const;
 
+// Programas y niveles que se presentan en la sección de herramientas.
 export const software = [
   { name: "CapCut", level: "Intermedio" },
   { name: "Adobe After Effects", level: "Intermedio" },
   { name: "Canva", level: "Intermedio" },
   { name: "Adobe Photoshop", level: "Básico" },
   { name: "Adobe Illustrator", level: "Básico" },
-];
+] as const;
