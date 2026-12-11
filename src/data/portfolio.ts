@@ -1,6 +1,6 @@
 // Datos personales compartidos por el encabezado, el hero y los enlaces de contacto.
 export const profile = {
-  name: "Hardly J. Jesus Brito",
+  name: "Hardly J Jesus Brito",
   initials: "HJ",
   role: "Multimedia Creative | Video Editor | Motion Graphics Designer",
   email: "jaybri1008@gmail.com",
@@ -110,9 +110,9 @@ export const projectFilters = [
 
 // Programas y niveles que se presentan en la sección de herramientas.
 export const software = [
-  { name: "CapCut", level: "Intermedio" },
-  { name: "Adobe After Effects", level: "Intermedio" },
-  { name: "Canva", level: "Intermedio" },
-  { name: "Adobe Photoshop", level: "Básico" },
-  { name: "Adobe Illustrator", level: "Básico" },
+  { name: "CapCut", level: "Intermedio", logo: "/tool-logos/capcut.png" },
+  { name: "Adobe After Effects", level: "Intermedio", logo: "/tool-logos/after-effects.png" },
+  { name: "Canva", level: "Intermedio", logo: "/tool-logos/canva.png" },
+  { name: "Adobe Photoshop", level: "Básico", logo: "/tool-logos/photoshop.png" },
+  { name: "Adobe Illustrator", level: "Básico", logo: "/tool-logos/illustrator.png" },
 ] as const;

@@ -45,6 +45,12 @@ export function Navigation() {
           <span className="brand-mark">{profile.initials}</span>
           <span className="brand-name">{profile.name}</span>
         </a>
+        <a
+          className="button button-cv"
+          href={`mailto:${profile.email}?subject=Solicitud%20de%20CV`}
+        >
+          Solicitar CV <Icon name="download" />
+        </a>
         <button
           className="menu-toggle focus-visible:ring-2 focus-visible:ring-sky-400"
           type="button"
@@ -71,12 +77,6 @@ export function Navigation() {
               {label}
             </a>
           ))}
-          <a
-            className="button button-small button-outline"
-            href={`mailto:${profile.email}?subject=Solicitud%20de%20CV`}
-          >
-            Solicitar CV <Icon name="arrow" />
-          </a>
         </div>
       </nav>
     </header>

@@ -16,6 +16,13 @@ npm run dev
 Abre la URL que muestra Vite. Para generar una versión de producción, ejecuta
 `npm run build`; los archivos listos para publicar quedan en `dist/`.
 
+## Formulario de contacto
+
+El formulario prepara un borrador dirigido al correo de contacto en Gmail,
+Outlook, Yahoo Mail o la aplicación de correo predeterminada que elija la
+persona. El visitante debe revisar y enviar el mensaje desde el servicio
+seleccionado; el sitio no lo envía automáticamente.
+
 ## Estructura
 
 ```text

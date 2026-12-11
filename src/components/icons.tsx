@@ -3,6 +3,12 @@ import type { ReactNode } from "react";
 // Reúne las formas SVG para reutilizar iconos con el mismo estilo en toda la interfaz.
 const iconPaths = {
   arrow: <path d="M7 17 17 7M7 7h10v10" />,
+  download: (
+    <>
+      <path d="M12 3v12m0 0 4-4m-4 4-4-4" />
+      <path d="M5 20h14" />
+    </>
+  ),
   play: <path d="m9 6 10 6-10 6V6Z" />,
   motion: (
     <>
@@ -28,6 +34,13 @@ const iconPaths = {
     <>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="m3 7 9 6 9-6" />
+    </>
+  ),
+  instagram: (
+    <>
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M17.5 6.5h.01" />
     </>
   ),
 } satisfies Record<string, ReactNode>;

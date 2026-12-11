@@ -26,7 +26,9 @@ export function About() {
             Disfruto explorando nuevas herramientas, experimentando con flujos de trabajo
             creativos y transformando ideas en experiencias digitales significativas.
           </p>
-          <a className="text-link" href="#contacto">Hablemos de una idea <span aria-hidden="true">↗</span></a>
+          <a className="button button-outline text-link" href="#contacto">
+            Hablemos de una idea <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </section>

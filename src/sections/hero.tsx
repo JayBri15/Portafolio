@@ -9,7 +9,12 @@ export function Hero() {
         <div className="hero-copy">
           <p className="eyebrow"><span className="status-dot" /> Creatividad que conecta ideas</p>
           <p className="hero-greeting">Hola, soy</p>
-          <h1 id="hero-title">Hardly J<br /><span>Jesus Brito</span></h1>
+          <h1 id="hero-title">
+            Hardly J{" "}
+            <small className="hero-name-note">(Sí, mi segundo nombre es una J y ya)</small>
+            <br />
+            <span>Jesus Brito</span>
+          </h1>
           <p className="hero-role">{profile.role}</p>
           <p className="hero-description">
             Combino creatividad y tecnología para crear contenido visual atractivo,
@@ -17,10 +22,10 @@ export function Hero() {
           </p>
           <div className="hero-actions">
             <a className="button button-primary" href="#proyectos">
-              Explora mi trabajo <Icon name="arrow" />
+              Explora mi trabajo 
             </a>
-            <a className="text-link" href="#sobre-mi">
-              Conóceme <span aria-hidden="true">↗</span>
+            <a className="button button-outline" href="#sobre-mi">
+              Conóceme
             </a>
           </div>
         </div>

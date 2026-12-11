@@ -36,7 +36,6 @@ export function AI() {
               </div>
             ))}
           </div>
-          <p className="ai-note"><Icon name="sparkle" /> Muestras reales pendientes de añadir. Las herramientas de IA forman parte del proceso creativo.</p>
         </div>
       </div>
     </section>
