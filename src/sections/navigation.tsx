@@ -47,7 +47,8 @@ export function Navigation() {
         </a>
         <a
           className="button button-cv"
-          href={`mailto:${profile.email}?subject=Solicitud%20de%20CV`}
+          href="/CV_Hardly_J_Jesus_Brito.pdf"
+          download="CV_Hardly_J_Jesus_Brito.pdf"
         >
           Solicitar CV <Icon name="download" />
         </a>
