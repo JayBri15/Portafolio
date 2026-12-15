@@ -38,7 +38,7 @@ export function Projects({ onOpenGallery }: { onOpenGallery: (id: string) => voi
             <p className="eyebrow">04 / Selección creativa</p>
             <h2 className="section-title" id="projects-title">Trabajo con <span>intención.</span></h2>
           </div>
-          <p>Una selección de proyectos. Las portadas son marcadores de posición hasta incorporar el material original.</p>
+          <p>Una selección de proyectos. Este ha sido un proceso de exploración y creación constante.</p>
         </div>
         <div className="project-filters reveal" role="group" aria-label="Filtrar proyectos">
           {projectFilters.map(({ label, value }) => {
