@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import { profile, projectFilters, projects } from "../data/portfolio";
+import { projectFilters, projects } from "../data/portfolio";
 import { Icon } from "../components/icons";
 
 /** Filtra la galería y renderiza una tarjeta por cada proyecto coincidente. */
-export function Projects() {
+export function Projects({ onOpenGallery }: { onOpenGallery: (id: string) => void }) {
   const [activeFilter, setActiveFilter] = useState<string>(projectFilters[0].value);
   // Conserva todos los proyectos para "all" y limita la galería para las demás opciones.
   const visibleProjects = projects.filter(
@@ -60,7 +60,14 @@ export function Projects() {
         </div>
         <div className="projects-grid">
           {visibleProjects.map((project) => (
-            <article className="project-card reveal" data-category={project.category} key={project.id}>
+            <button
+              className="project-card reveal"
+              data-category={project.category}
+              type="button"
+              aria-label={`Abrir galería de ${project.title}`}
+              onClick={() => onOpenGallery(project.id)}
+              key={project.id}
+            >
               <div
                 className={`project-cover project-cover-${project.visual}`}
                 role="img"
@@ -68,12 +75,18 @@ export function Projects() {
               >
                 <div className="project-cover-ui">
                   <span className="project-cover-label">{project.context}</span>
-                  <span className="project-cover-index">{project.number} / 02</span>
+                  <span className="project-cover-index">
+                    {project.number} / {String(projects.length).padStart(2, "0")}
+                  </span>
                   <div className="project-cover-placeholder">
                     {project.visual === "motion" ? (
                       <><span className="motion-word">MOTION<span>.</span></span><span className="motion-lines" /></>
-                    ) : (
+                    ) : project.visual === "editing" ? (
                       <><span className="edit-play">▶</span><span className="edit-track"><i /><i /><i /><i /><i /></span></>
+                    ) : project.visual === "design" ? (
+                      <span className="design-cover-art"><span>VISUAL</span><strong>GRID</strong></span>
+                    ) : (
+                      <Icon className="ai-cover-icon" name="sparkle" />
                     )}
                     <small>VISTA PREVIA PENDIENTE</small>
                   </div>
@@ -84,14 +97,9 @@ export function Projects() {
                 <div className="project-meta"><span>{project.category}</span><span>{project.context}</span></div>
                 <h3>{project.title}</h3>
                 <p>{project.description}</p>
-                <a
-                  className="text-link"
-                  href={`mailto:${profile.email}?subject=${encodeURIComponent(`Consulta sobre ${project.title}`)}`}
-                >
-                  Consultar proyecto <Icon name="arrow" />
-                </a>
+                <span className="text-link">Ver galería <Icon name="arrow" /></span>
               </div>
-            </article>
+            </button>
           ))}
         </div>
         <p className="projects-empty" hidden={visibleProjects.length > 0}>
