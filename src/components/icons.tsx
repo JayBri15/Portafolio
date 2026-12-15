@@ -10,6 +10,7 @@ const iconPaths = {
     </>
   ),
   play: <path d="m9 6 10 6-10 6V6Z" />,
+  pause: <path d="M9 5v14M15 5v14" />,
   motion: (
     <>
       <path d="M4 12h4l3-7 4 14 3-7h2" />
