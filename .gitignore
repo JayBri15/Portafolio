@@ -1,0 +1,6 @@
+# Dependencias instaladas localmente.
+node_modules/
+
+# Salida de producción y caché incremental del compilador TypeScript.
+dist/
+*.tsbuildinfo

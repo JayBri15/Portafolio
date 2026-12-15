@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="140 300 520 390">
+  <!-- Silueta del personaje sobre un lienzo transparente. -->
+  <path
+    d="M153 677c12-23 27-57 39-84 14-32 21-70 24-106 3-36 8-66 20-95 18-42 48-61 86-70 45-11 94-4 130 12 24 10 42 23 58 33 24 12 48 9 69 9 30 0 56 13 70 36-31-4-59 0-81 7-44 12-79 36-101 67-12 17-19 32-13 51 6 20 23 51 32 76 9 25 18 46 25 64H153Z"
+    fill="#172f4f"
+    stroke="#05080d"
+    stroke-linejoin="round"
+    stroke-width="4"
+  />
+  <!-- Pico naranja delineado como en la ilustración original. -->
+  <path
+    d="M438 414c21 5 46 4 66-4 18-7 32-18 8-42 26 12 51 9 68 9 29 2 56 15 69 35-29-3-57 0-80 7-26 8-51 24-76 27-18 2-44-8-58-16-9-5-13-11 3-16Z"
+    fill="#f7940c"
+    stroke="#05080d"
+    stroke-linejoin="round"
+    stroke-width="3.5"
+  />
+  <!-- Parche blanco del pecho, dibujado como forma y no como hueco transparente. -->
+  <path
+    d="M248 677c7-30 25-61 44-81 19-20 39-23 58-32 26-12 50-25 64-36 18 19 35 40 45 60 15 30 23 63 32 89H248Z"
+    fill="#fff"
+    stroke="#05080d"
+    stroke-linejoin="round"
+    stroke-width="4"
+  />
+  <!-- Ala clara que cruza el costado del personaje. -->
+  <path
+    d="M335 428c-7 26-14 54-3 77 10 21 31 29 64 25-21 18-46 21-74 18-35-4-61-19-75-42-14-23-11-55 0-76 13-24 39-30 58-25 15 3 26 12 30 23Z"
+    fill="#fff"
+    stroke="#05080d"
+    stroke-linejoin="round"
+    stroke-width="4"
+  />
+  <!-- Rasgos faciales simplificados para que la expresión se lea en pequeño. -->
+  <path d="M379 376c8-20 34-23 48-4-15-8-33-6-48 4Z" fill="#f7940c" stroke="#05080d" stroke-width="3" />
+  <path d="M384 385c9-16 27-16 37 2l1 10c-12-9-27-10-38-12Z" fill="#05080d" />
+  <path d="M403 375c5 0 9 3 12 7-5-2-9-3-14-3Z" fill="#fff" />
+  <path d="M370 400c20-12 48-9 65 5-22-7-43-8-65-5Z" fill="#f7940c" stroke="#05080d" stroke-width="3" />
+</svg>
