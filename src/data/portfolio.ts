@@ -24,6 +24,7 @@ export const skillGroups = [
     title: "Edición de video",
     description:
       "Ritmo, continuidad y detalle para construir piezas audiovisuales claras y atractivas.",
+    backgroundVideo: "/Portafolio%20Bucle%20EV.mp4",
     icon: "play",
     skills: [
       "Edición y montaje",
@@ -39,6 +40,7 @@ export const skillGroups = [
     title: "Motion graphics",
     description:
       "Recursos gráficos en movimiento que suman energía y narrativa a cada pieza.",
+    backgroundVideo: "/Portafolio%20Bucle%20MG.mp4",
     icon: "motion",
     skills: [
       "Tipografía animada",
@@ -54,6 +56,7 @@ export const skillGroups = [
     title: "Diseño gráfico",
     description:
       "Composición y lenguaje visual aplicados a formatos digitales y piezas gráficas.",
+    backgroundVideo: "/Portafolio%20Bucle%20DG.mp4",
     icon: "design",
     skills: [
       "Afiches y flyers",

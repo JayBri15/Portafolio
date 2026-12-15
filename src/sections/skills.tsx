@@ -15,14 +15,27 @@ export function Skills() {
         </div>
         <div className="skills-grid">
           {/* Cada grupo produce una tarjeta con su resumen y lista de habilidades. */}
-          {skillGroups.map(({ number, title, description, icon, skills }) => (
+          {skillGroups.map(({ number, title, description, backgroundVideo, icon, skills }) => (
             <article className="skill-card reveal" key={number}>
-              <div className="skill-card-top">
-                <span className="card-number">{number}</span>
-                <span className="skill-icon"><Icon name={icon} /></span>
+              <div className="skill-card-intro">
+                <video
+                  className="skill-card-video"
+                  src={backgroundVideo}
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="metadata"
+                  aria-hidden="true"
+                  tabIndex={-1}
+                />
+                <div className="skill-card-top">
+                  <span className="card-number">{number}</span>
+                  <span className="skill-icon"><Icon name={icon} /></span>
+                </div>
+                <h3>{title}</h3>
+                <p className="skill-description">{description}</p>
               </div>
-              <h3>{title}</h3>
-              <p className="skill-description">{description}</p>
               <ul className="skill-list">
                 {skills.map((skill) => <li key={skill}>{skill}</li>)}
               </ul>
